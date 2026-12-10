@@ -113,6 +113,51 @@
 
       <section class="rsvp section-pad">
         <p class="eyebrow">YOUR PRESENCE IS OUR JOY</p>
+        <h2>Konfirmasi Kehadiran</h2>
+        <p>Mohon bantu kami menyiapkan acara dengan mengisi konfirmasi kehadiran berikut.</p>
+        <form id="rsvpForm" class="rsvp-form">
+          <label for="rsvpName">Nama tamu</label>
+          <input id="rsvpName" name="name" type="text" placeholder="Nama Anda" required>
+          <label for="rsvpStatus">Konfirmasi kehadiran</label>
+          <select id="rsvpStatus" name="status" required>
+            <option value="Hadir">Insyaallah hadir</option>
+            <option value="Tidak dapat hadir">Mohon maaf, tidak dapat hadir</option>
+          </select>
+          <label for="rsvpCount">Jumlah tamu yang hadir</label>
+          <select id="rsvpCount" name="count">
+            <option value="1 orang">1 orang</option>
+            <option value="2 orang">2 orang</option>
+            <option value="3 orang">3 orang</option>
+            <option value="4 orang">4 orang</option>
+            <option value="5 orang atau lebih">5 orang atau lebih</option>
+          </select>
+          <label for="rsvpMessage">Ucapan atau doa (opsional)</label>
+          <textarea id="rsvpMessage" name="message" rows="3" placeholder="Tuliskan doa dan ucapan Anda"></textarea>
+          <button class="gold-button rsvp-submit" type="submit">Kirim Konfirmasi via WhatsApp ↗</button>
+        </form>
+        <p class="rsvp-note">Konfirmasi akan dikirim ke WhatsApp keluarga mempelai.</p>
+      </section>
+
+      <section class="gift section-pad">
+        <p class="eyebrow">WEDDING GIFT</p>
+        <h2>Tanda Kasih</h2>
+        <p class="gift-intro">Doa restu Anda merupakan hadiah terindah bagi kami. Namun apabila ingin berbagi tanda kasih, dapat melalui rekening berikut.</p>
+        <div class="bank-card">
+          <div class="bank-top"><strong>BNI</strong><span>TRANSFER BANK</span></div>
+          <p class="account-number">1271814582</p>
+          <p class="account-owner">YUNI NURKAMILA</p>
+          <button type="button" class="copy-account" data-account="1271814582">Salin Nomor Rekening</button>
+        </div>
+        <div class="bank-card">
+          <div class="bank-top"><strong>BCA</strong><span>TRANSFER BANK</span></div>
+          <p class="account-number">7111870822</p>
+          <p class="account-owner">JUNAEDI</p>
+          <button type="button" class="copy-account" data-account="7111870822">Salin Nomor Rekening</button>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" aria-live="polite"></p>
+      </section>
+
+      <section class="rsvp section-pad">
         <h2>Doa & Ucapan</h2>
         <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu.</p>
         <p class="closing">Atas kehadiran serta doa restunya, kami ucapkan terima kasih.</p>

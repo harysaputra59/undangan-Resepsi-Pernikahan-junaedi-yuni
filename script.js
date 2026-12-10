@@ -55,3 +55,39 @@ setInterval(updateCountdown, 1000);
 // Nama tamu dapat diisi melalui tautan: ?to=Nama%20Tamu
 const guest = new URLSearchParams(location.search).get('to');
 if (guest) document.getElementById('guestName').textContent = guest;
+
+
+// RSVP dikirim melalui WhatsApp ke nomor keluarga mempelai.
+const rsvpForm = document.getElementById('rsvpForm');
+const rsvpWhatsApp = '6283873563379';
+if (rsvpForm) {
+  rsvpForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const name = document.getElementById('rsvpName').value.trim();
+    const status = document.getElementById('rsvpStatus').value;
+    const count = document.getElementById('rsvpCount').value;
+    const message = document.getElementById('rsvpMessage').value.trim();
+    const text = [
+      'Assalamu’alaikum, saya ingin mengonfirmasi undangan pernikahan Junaedi & Yuni.',
+      'Nama: ' + name,
+      'Konfirmasi: ' + status,
+      'Jumlah: ' + (status === 'Hadir' ? count : '-'),
+      message ? 'Ucapan/Doa: ' + message : ''
+    ].filter(Boolean).join('\n');
+    window.open('https://wa.me/' + rsvpWhatsApp + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+  });
+}
+
+// Tombol salin nomor rekening.
+document.querySelectorAll('.copy-account').forEach((button) => {
+  button.addEventListener('click', async () => {
+    const number = button.dataset.account;
+    const feedback = document.getElementById('copyFeedback');
+    try {
+      await navigator.clipboard.writeText(number);
+      feedback.textContent = 'Nomor rekening ' + number + ' berhasil disalin.';
+    } catch (_) {
+      feedback.textContent = 'Nomor rekening: ' + number;
+    }
+  });
+});

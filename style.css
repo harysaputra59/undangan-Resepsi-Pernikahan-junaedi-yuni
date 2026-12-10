@@ -81,3 +81,24 @@ footer{background:#17130e;color:#b5a17e;padding:28px 15px;font-size:9px;letter-s
 .music-title{font-size:9px;letter-spacing:.5px;color:#e7d4ad;max-width:95px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .music-control label{border-left:1px solid #8e713f;padding-left:9px}
 @media(max-width:480px){.photo-grid{gap:8px}.photo{padding:3px}.photo img{min-height:155px}.photo-tall img{min-height:318px}.gallery h2{font-size:34px}.music-title{max-width:65px}}
+
+
+/* RSVP dan wedding gift */
+.rsvp-form{max-width:460px;margin:30px auto 0;text-align:left;display:flex;flex-direction:column;gap:9px}
+.rsvp-form label{font-size:10px;letter-spacing:.5px;color:#705b39;font-weight:600;margin-top:8px}
+.rsvp-form input,.rsvp-form select,.rsvp-form textarea{width:100%;border:1px solid #d5c39c;background:#fffdf8;color:#3b3020;padding:13px 12px;border-radius:2px;font:12px Montserrat,Arial,sans-serif;outline-color:#b68b43}
+.rsvp-form textarea{resize:vertical}
+.rsvp-submit{width:100%;margin-top:12px}
+.rsvp-note{font-size:9px!important;margin-top:15px!important;color:#9b8b70!important}
+.gift{background:#eee5d4}
+.gift h2{font:500 40px "Cormorant Garamond",Georgia,serif;color:#4a3921;margin:12px 0 18px}
+.gift-intro{max-width:500px;margin:0 auto 28px;font-size:12px;line-height:2;color:#776b58}
+.bank-card{max-width:430px;margin:15px auto;padding:23px 24px;text-align:left;background:linear-gradient(135deg,#33291b,#17130e);border:1px solid #c7a45c;color:#f6e8c8;box-shadow:0 8px 22px #34261520}
+.bank-top{display:flex;align-items:center;justify-content:space-between;color:#e6c77f}
+.bank-top strong{font-size:23px;letter-spacing:2px}
+.bank-top span{font-size:8px;letter-spacing:2px}
+.account-number{font:30px "Cormorant Garamond",Georgia,serif;letter-spacing:2px;margin:24px 0 4px;color:#fff5dc}
+.account-owner{font-size:10px;letter-spacing:1.5px;color:#d9c49a;margin:0 0 18px}
+.copy-account{background:transparent;border:1px solid #b99552;color:#ead9ad;padding:9px 13px;font:10px Montserrat,sans-serif;letter-spacing:.5px;cursor:pointer}
+.copy-account:hover{background:#c7a45c;color:#21180b}
+.copy-feedback{min-height:16px;font-size:10px;color:#795a2c}
