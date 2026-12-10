@@ -6,15 +6,14 @@ const audio = document.getElementById('backgroundMusic');
 const musicToggle = document.getElementById('musicToggle');
 const musicFile = document.getElementById('musicFile');
 let objectUrl = null;
+audio.volume = 0.58;
 
 openButton.addEventListener('click', async () => {
   cover.classList.add('hidden');
   invitation.classList.remove('hidden');
   musicControl.classList.remove('hidden');
   window.scrollTo({top: 0, behavior: 'smooth'});
-  if (audio.src) {
-    try { await audio.play(); musicToggle.textContent = '♫'; } catch (_) {}
-  }
+  try { await audio.play(); musicToggle.textContent = '♫'; } catch (_) { musicToggle.textContent = '▶'; }
 });
 
 musicFile.addEventListener('change', () => {

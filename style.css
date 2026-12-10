@@ -68,3 +68,16 @@ footer{background:#17130e;color:#b5a17e;padding:28px 15px;font-size:9px;letter-s
 .music-control label{font-size:10px;cursor:pointer}
 .music-control input{display:none}
 @media(max-width:480px){.section-pad{padding:62px 20px}.cover-frame{min-height:82vh;padding:45px 18px}.names{gap:10px}.monogram{width:68px;height:68px}.name-card h3{font-size:25px}.countdown{gap:6px}.countdown div{min-width:0;flex:1}.countdown strong{font-size:27px}.arabic{font-size:19px}}
+
+/* Galeri foto prewedding */
+.gallery{background:#f8f3e9}
+.gallery h2{font:500 40px "Cormorant Garamond",Georgia,serif;color:#4a3921;margin:12px 0}
+.gallery-intro{font-size:12px;line-height:1.9;color:#776b58;margin:0 auto 30px;max-width:460px}
+.photo-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:600px;margin:0 auto}
+.photo{margin:0;overflow:hidden;border:1px solid #c7a45c;padding:5px;background:#fffaf0;box-shadow:0 8px 24px #34261518}
+.photo img{display:block;width:100%;height:100%;min-height:210px;object-fit:cover}
+.photo-tall{grid-row:span 2}
+.photo-tall img{min-height:435px}
+.music-title{font-size:9px;letter-spacing:.5px;color:#e7d4ad;max-width:95px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.music-control label{border-left:1px solid #8e713f;padding-left:9px}
+@media(max-width:480px){.photo-grid{gap:8px}.photo{padding:3px}.photo img{min-height:155px}.photo-tall img{min-height:318px}.gallery h2{font-size:34px}.music-title{max-width:65px}}
